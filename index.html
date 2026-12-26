@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Faraz.dev | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">Faraz.dev</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <button id="themeToggle">Light Mode</button>
+    </header>
+
+    <!-- HERO SECTION -->
+    <div class="hero" id="home">
+
+        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hi, I'm <span>Faraz Ahmad</span></h1>
+
+        <h2>Future Software Developer</h2>
+
+        <p>
+            I am learning programming and building
+            modern websites using HTML, CSS and JavaScript.
+        </p>
+
+        <a href="projects.html" class="btn">
+            View My Projects
+        </a>
+
+        <h3 id="clock">Loading time...</h3>
+
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            I'm learning programming and web development.
+            My goal is to build modern and useful websites.
+        </p>
+
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects">
+
+        <h2>My Projects</h2>
+
+        <div class="project">
+
+            <h3>My First Website</h3>
+
+            <p>
+                This is my first HTML, CSS and JavaScript project.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <p>Email: yourname@example.com</p>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© 2026 Faraz.dev. All rights reserved.</p>
+
+    </footer>
+    <button id="topButton" title="Go to Top">↑</button>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        function updateClock() {
+
+            const now = new Date();
+
+            document.getElementById("clock").innerText =
+                now.toLocaleTimeString();
+
+        }
+
+        updateClock();
+
+        setInterval(updateClock, 1000);
+    </script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
